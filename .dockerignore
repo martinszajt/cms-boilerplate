@@ -1,0 +1,25 @@
+# Node
+node_modules
+dist
+
+# Docker
+docker/Dockerfile*
+docker/docker-compose*
+
+# Samples
+.env.sample
+.env.example
+
+# Kubernetes
+k8s
+secrets.yaml
+secrets.yml
+secret.yaml
+secret.yml
+
+# Misc
+.gitignore
+.gcloudignore
+cloudbuild
+cloudbuild.yaml
+README.md

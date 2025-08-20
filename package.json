@@ -1,0 +1,40 @@
+{
+  "name": "martin-szajt-cms",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Customized CMS based on Strapi",
+  "scripts": {
+    "develop": "strapi develop",
+    "develop-admin": "strapi develop --watch-admin",
+    "start": "strapi start",
+    "build": "strapi build",
+    "strapi": "strapi",
+    "plugin:generate": "strapi generate plugin"
+  },
+  "dependencies": {
+    "@_sh/strapi-plugin-ckeditor": "^1.1.0",
+    "@google-cloud/cloudbuild": "^3.0.0",
+    "@strapi-community/strapi-provider-upload-google-cloud-storage": "^4.1.7",
+    "@strapi/plugin-graphql": "4.1.12",
+    "@strapi/plugin-i18n": "4.1.12",
+    "@strapi/plugin-users-permissions": "4.1.12",
+    "@strapi/strapi": "4.1.12",
+    "better-sqlite3": "7.4.6",
+    "dotenv": "^16.0.1",
+    "mysql": "^2.18.1"
+  },
+  "author": {
+    "name": "mszajt"
+  },
+  "strapi": {
+    "uuid": "c97b7c2f-47fc-43fc-8666-84078450966a"
+  },
+  "engines": {
+    "node": ">=12.x.x <=16.x.x",
+    "npm": ">=6.0.0"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "webpack": "^5.73.0"
+  }
+}

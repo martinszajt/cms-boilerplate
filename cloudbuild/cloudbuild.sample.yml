@@ -1,0 +1,15 @@
+steps:
+  # build image
+  - timeout: 600s
+    name: 'gcr.io/cloud-builders/docker'
+    args: ['build', '-t', 'gcr.io/project-name/base-cms:prod', '-f', 'docker/DockerfileProd', '.']
+
+images: ['gcr.io/project-name/base-cms:prod']
+
+options:
+  logging: CLOUD_LOGGING_ONLY
+  #! Uncomment only if the builds are throttling
+  #machineType: N1_HIGHCPU_8
+  #diskSizeGb: '20'
+
+timeout: 660s

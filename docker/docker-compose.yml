@@ -1,0 +1,19 @@
+version: "3.7"
+
+services:
+  cms-db:
+    image: mysql
+    command: --default-authentication-plugin=mysql_native_password
+    restart: always
+    environment:
+      - MYSQL_DATABASE=cms
+      - MYSQL_USER=cms
+      - MYSQL_PASSWORD=cms
+      - MYSQL_ROOT_PASSWORD=root
+    ports:
+      - 3307:3306
+    volumes:
+      - cms-db:/var/lib/mysql
+volumes:
+  cms-db:
+    name: cms-db
